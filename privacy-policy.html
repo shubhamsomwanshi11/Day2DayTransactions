@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Day2Day Transactions</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:      #F5F2EE;
+      --surface: #FFFFFF;
+      --text:    #1A1A1A;
+      --muted:   #8A8A8A;
+      --border:  rgba(0,0,0,0.09);
+      --income:  #2D7A4F;
+      --accent:  #2D7A4F;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      padding: 0 16px 80px;
+    }
+
+    /* ── Header ── */
+    header {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 56px 0 36px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 40px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(45,122,79,0.10);
+      padding: 4px 10px;
+      border-radius: 20px;
+      margin-bottom: 14px;
+    }
+
+    header h1 {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.6px;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* ── Content ── */
+    .content {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    /* ── TOC ── */
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-bottom: 40px;
+    }
+
+    .toc-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .toc ol {
+      padding-left: 18px;
+    }
+
+    .toc li {
+      margin-bottom: 6px;
+    }
+
+    .toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .toc a:hover { text-decoration: underline; }
+
+    /* ── Sections ── */
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 16px;
+    }
+
+    section h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: rgba(45,122,79,0.10);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    section p { margin-bottom: 12px; color: var(--text); }
+    section p:last-child { margin-bottom: 0; }
+
+    section ul, section ol {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+
+    section li {
+      margin-bottom: 7px;
+      color: var(--text);
+    }
+
+    section li:last-child { margin-bottom: 0; }
+
+    /* ── Info boxes ── */
+    .info-box {
+      background: rgba(45,122,79,0.07);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 10px 10px 0;
+      padding: 12px 16px;
+      margin: 14px 0;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    /* ── Data table ── */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      margin: 14px 0;
+    }
+
+    thead tr { background: rgba(45,122,79,0.08); }
+    th {
+      text-align: left;
+      padding: 10px 14px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    /* ── Contact card ── */
+    .contact-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-top: 12px;
+    }
+
+    .contact-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: rgba(45,122,79,0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .contact-card a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-card a:hover { text-decoration: underline; }
+    .contact-card .label { font-size: 11px; color: var(--muted); margin-bottom: 2px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+
+    /* ── Footer ── */
+    footer {
+      max-width: 720px;
+      margin: 48px auto 0;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    footer strong { color: var(--text); }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 26px; }
+      section { padding: 20px 20px; }
+      .toc { padding: 18px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="badge">Legal</div>
+    <h1>Privacy Policy</h1>
+    <p><strong>Day2Day Transactions</strong> &nbsp;·&nbsp; Effective date: April 28, 2026 &nbsp;·&nbsp; Last updated: April 28, 2026</p>
+  </header>
+
+  <div class="content">
+
+    <!-- Intro -->
+    <section>
+      <p>
+        Welcome to <strong>Day2Day Transactions</strong> ("the App"). Your privacy matters to us.
+        This Privacy Policy explains what information we collect, how we use it, and the choices you have.
+        By using the App, you agree to the practices described in this policy.
+      </p>
+      <div class="info-box">
+        We do not sell, rent, or share your personal financial data with advertisers or third parties for marketing purposes — ever.
+      </div>
+    </section>
+
+    <!-- TOC -->
+    <div class="toc">
+      <div class="toc-title">Table of Contents</div>
+      <ol>
+        <li><a href="#s1">Information We Collect</a></li>
+        <li><a href="#s2">How We Use Your Information</a></li>
+        <li><a href="#s3">Data Storage &amp; Security</a></li>
+        <li><a href="#s4">Third-Party Services</a></li>
+        <li><a href="#s5">Notifications</a></li>
+        <li><a href="#s6">Children's Privacy</a></li>
+        <li><a href="#s7">Your Rights &amp; Choices</a></li>
+        <li><a href="#s8">Data Retention</a></li>
+        <li><a href="#s9">Changes to This Policy</a></li>
+        <li><a href="#s10">Contact Us</a></li>
+      </ol>
+    </div>
+
+    <!-- 1 -->
+    <section id="s1">
+      <h2><span class="num">1</span> Information We Collect</h2>
+      <p>We collect only what is necessary to provide the core features of the App. There are two modes of use:</p>
+
+      <p><strong>Local-only mode (no account)</strong> — all data stays on your device. We collect no personal information.</p>
+      <p><strong>Signed-in mode (cloud sync)</strong> — when you create an account, we collect and store:</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>What we collect</th>
+            <th>Why</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Account</strong></td>
+            <td>Email address, display name</td>
+            <td>Authentication &amp; personalised greeting</td>
+          </tr>
+          <tr>
+            <td><strong>Transactions</strong></td>
+            <td>Type (income/expense), amount, title, category, notes, date &amp; time</td>
+            <td>Core ledger functionality</td>
+          </tr>
+          <tr>
+            <td><strong>People / Borrowing</strong></td>
+            <td>Contact name, transaction amounts, notes, dates</td>
+            <td>Borrow &amp; lend tracking</td>
+          </tr>
+          <tr>
+            <td><strong>Goals</strong></td>
+            <td>Goal title, target amount, saved amount, deadline</td>
+            <td>Savings goal tracking</td>
+          </tr>
+          <tr>
+            <td><strong>Preferences</strong></td>
+            <td>Currency, theme, notification settings, budget</td>
+            <td>Personalisation</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>We do <strong>not</strong> collect bank account numbers, card details, government IDs, location data, contacts, camera access, or any other sensitive personal information.</p>
+    </section>
+
+    <!-- 2 -->
+    <section id="s2">
+      <h2><span class="num">2</span> How We Use Your Information</h2>
+      <ul>
+        <li>To provide, maintain, and improve the App's features.</li>
+        <li>To sync your data across your devices when you are signed in.</li>
+        <li>To send you scheduled notifications you have opted into (daily summaries, budget alerts, goal check-ins).</li>
+        <li>To display your financial summaries, statistics, and reports within the App.</li>
+        <li>To generate PDF reports that you choose to export and share.</li>
+      </ul>
+      <p>We do <strong>not</strong> use your financial data for advertising, profiling, or any purpose beyond operating the App.</p>
+    </section>
+
+    <!-- 3 -->
+    <section id="s3">
+      <h2><span class="num">3</span> Data Storage &amp; Security</h2>
+      <p>
+        <strong>Local mode:</strong> Data is stored on your device using secure local storage. It is never transmitted to our servers.
+      </p>
+      <p>
+        <strong>Cloud sync mode:</strong> Data is stored in <strong>Google Firebase Firestore</strong>, a cloud database provided by Google LLC. Data is encrypted in transit (TLS) and at rest. Access is restricted to your authenticated account only — no other user can read your data.
+      </p>
+      <p>
+        While we take reasonable technical measures to protect your data, no method of electronic storage or transmission is 100% secure. We encourage you to use a strong password for your account.
+      </p>
+    </section>
+
+    <!-- 4 -->
+    <section id="s4">
+      <h2><span class="num">4</span> Third-Party Services</h2>
+      <p>The App uses the following third-party services. Each has its own privacy policy.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Provider</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Firebase Authentication</td>
+            <td>Google LLC</td>
+            <td>Account creation &amp; sign-in</td>
+          </tr>
+          <tr>
+            <td>Cloud Firestore</td>
+            <td>Google LLC</td>
+            <td>Cloud data storage &amp; sync</td>
+          </tr>
+          <tr>
+            <td>Expo (EAS)</td>
+            <td>Expo Inc.</td>
+            <td>App build &amp; delivery infrastructure</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        Google's privacy policy is available at
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.
+        Expo's privacy policy is available at
+        <a href="https://expo.dev/privacy" target="_blank" rel="noopener">expo.dev/privacy</a>.
+      </p>
+      <p>We do not integrate any advertising SDKs or analytics platforms that track you across other apps.</p>
+    </section>
+
+    <!-- 5 -->
+    <section id="s5">
+      <h2><span class="num">5</span> Notifications</h2>
+      <p>
+        The App may request permission to send you local push notifications. These notifications are optional and entirely controlled by you in <strong>Settings → Notifications</strong>. They include:
+      </p>
+      <ul>
+        <li>Daily transaction reminders</li>
+        <li>Daily spending summaries (at your chosen time)</li>
+        <li>Budget check alerts</li>
+        <li>Weekly goal check-ins</li>
+      </ul>
+      <p>
+        You can disable all notifications at any time within the App or through your device's system settings. Notification data is processed locally on your device and is never sent to our servers.
+      </p>
+    </section>
+
+    <!-- 6 -->
+    <section id="s6">
+      <h2><span class="num">6</span> Children's Privacy</h2>
+      <p>
+        Day2Day Transactions is not directed at children under the age of 13 (or the applicable minimum age in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided us with personal data, please contact us and we will delete it promptly.
+      </p>
+    </section>
+
+    <!-- 7 -->
+    <section id="s7">
+      <h2><span class="num">7</span> Your Rights &amp; Choices</h2>
+      <p>Depending on your location, you may have the following rights regarding your data:</p>
+      <ul>
+        <li><strong>Access:</strong> You can view all your data directly within the App at any time.</li>
+        <li><strong>Correction:</strong> You can edit or delete any transaction, person, or goal in the App.</li>
+        <li><strong>Deletion:</strong> You can delete your account and all associated cloud data by contacting us at the email below. Local data can be cleared by uninstalling the App.</li>
+        <li><strong>Portability:</strong> You can export your data as a PDF report from the Home screen at any time.</li>
+        <li><strong>Opt-out of notifications:</strong> Toggle off notifications in Settings or your device settings.</li>
+      </ul>
+      <div class="info-box">
+        To request account or data deletion, email us at <strong>shubhamsomwanshi11@gmail.com</strong> with the subject line "Data Deletion Request". We will process your request within 30 days.
+      </div>
+    </section>
+
+    <!-- 8 -->
+    <section id="s8">
+      <h2><span class="num">8</span> Data Retention</h2>
+      <p>
+        We retain your data for as long as your account is active. If you delete your account, all associated data in Firebase is permanently deleted within 30 days. Local data stored on your device is removed when you uninstall the App.
+      </p>
+    </section>
+
+    <!-- 9 -->
+    <section id="s9">
+      <h2><span class="num">9</span> Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. When we do, we will revise the "Last updated" date at the top of this page. For significant changes, we will notify you via an in-app notice. Your continued use of the App after changes are posted constitutes acceptance of the updated policy.
+      </p>
+    </section>
+
+    <!-- 10 -->
+    <section id="s10">
+      <h2><span class="num">10</span> Contact Us</h2>
+      <p>If you have any questions, concerns, or requests about this Privacy Policy or your data, please reach out:</p>
+
+      <div class="contact-card">
+        <div class="contact-icon">✉️</div>
+        <div>
+          <div class="label">Email</div>
+          <a href="mailto:shubhamsomwanshi11@gmail.com">shubhamsomwanshi11@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="contact-card" style="margin-top: 10px;">
+        <div class="contact-icon">📱</div>
+        <div>
+          <div class="label">App</div>
+          Day2Day Transactions — available on Android
+        </div>
+      </div>
+
+      <p style="margin-top: 16px;">We aim to respond to all privacy-related inquiries within <strong>5 business days</strong>.</p>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 <strong>Day2Day Transactions</strong>. All rights reserved.</p>
+    <p style="margin-top: 6px;">This policy is effective as of April 28, 2026.</p>
+  </footer>
+
+</body>
+</html>
